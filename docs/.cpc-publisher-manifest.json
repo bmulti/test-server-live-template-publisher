@@ -1,0 +1,20 @@
+{
+  "files": [
+    "docs/content-assets.json",
+    "docs/cpc_live_template_publisher-brochure.htm",
+    "docs/en.html",
+    "docs/files/cpc_live_template_publisher-brochure.htm",
+    "docs/files/depth_lifter_learning_page.html",
+    "docs/files/editor.html",
+    "docs/files/learn.htm",
+    "docs/files/page_template.html",
+    "docs/files/sample_output.html",
+    "docs/files/six_mathematical_concepts.html",
+    "docs/images/favicon-icon.png",
+    "docs/images/logo-logo.png",
+    "docs/images/splash-cpc-live-template-publisher-spash.webp",
+    "docs/index.html",
+    "docs/styles.css"
+  ],
+  "managed_by": "CPC GitHub Code Publisher"
+}
